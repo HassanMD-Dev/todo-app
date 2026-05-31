@@ -58,7 +58,7 @@ h1 {
   cursor: pointer;
 }
 #adTodo::placeholder {
-  padding-left: 30px;
+  padding-left: 10px;
 }
 #addBtn {
   width: 80px;
