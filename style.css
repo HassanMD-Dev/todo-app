@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #faf7f2;
+}
+h1 {
+  font-size: 38px;
+}
+.bContainer {
+  margin-top: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+.container {
+  width: 380px;
+  padding: 10px 14px;
+}
+#adTodo {
+  width: 258px;
+  height: 35px;
+  border-radius: 10px;
+  border: none;
+}
+.list {
+  margin-top: 22px;
+  height: 280px;
+  padding: 10px 10px;
+  overflow-y: auto;
+}
+#ulList {
+  list-style-type: none;
+}
+#ulList > li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0px;
+}
+#ulList > li > span > i {
+  cursor: pointer;
+}
+#ulList > li > span > .fa-pen-to-square {
+  color: #2563eb;
+  cursor: pointer;
+}
+#ulList > li > span > .fa-trash {
+  color: #dc2626;
+  cursor: pointer;
+}
+#adTodo::placeholder {
+  padding-left: 30px;
+}
+#addBtn {
+  width: 80px;
+  height: 35px;
+  padding: 2px 5px;
+  border-radius: 10px;
+  background-color: #2563eb;
+  cursor: pointer;
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+}
+#addBtn:active {
+  scale: 0.95;
+}
+#deleteAllBtn {
+  background-color: #dc2626;
+  width: 300px;
+  height: 38px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  margin-left: 45px;
+  border: none;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+#deleteAllBtn:active {
+  scale: 0.95;
+}
